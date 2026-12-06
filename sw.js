@@ -1,4 +1,4 @@
-const CACHE_NAME = 'landmark-trials-v2';
+const CACHE_NAME = 'landmark-trials-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
